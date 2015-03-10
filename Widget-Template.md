@@ -12,4 +12,20 @@ define(function(require){
 })
 ```
 
-Once your widget is created, the 'this.view' member can be embedded into any parent widget.
+Once your widget is created, the 'this.view' member can be embedded into any parent widget. This can be achieved by require()'ing your widget in the parent widget, and appending the widget view somewhere into the parent view like so:
+
+```javascript
+define(function(require){
+	return function(){
+		var id = require("widgetRegistry").register(this,"<AddYourWidgetName>")
+		var socket = require("socket")
+		this.view = $('<div class="<NameYourWidgetContainer>">')
+		this.handleMessage = function(message){
+		}
+
+		var myChildWidget = require("myChildWidgetName")
+		var myChild = new myChildWidget()
+		this.view.append(myChild.view)
+	}
+})
+```
