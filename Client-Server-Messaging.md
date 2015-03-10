@@ -3,15 +3,15 @@ After instantiating a widget using the widget template, the widget holds a refer
 The server response will use the data in your packet's request.header field to route the response back to the widgets handlemessage() function. Here is a minimal example that calls the server side function "get" with the parameter "tracks". The server receives the json request, and translates it to it's own internal "get('tracks')" call:
 
 ```javascript
-	this.handleMessage = function(message){
-		console.log('message response:',message)
-	}
+this.handleMessage = function(message){
+	console.log('message response:',message)
+}
 
-	var request = {}
-	request.command = "get"
-	request.header = {id:id}
-	request.args = ["tracks"]
-	socket.write(request)
+var request = {}
+request.command = "get"
+request.header = {id:id}
+request.args = ["tracks"]
+socket.write(request)
 ```
 
 The packet structure is implicitly defined. A complete list of it's structure is described below:
