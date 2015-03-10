@@ -6,8 +6,8 @@ define(function(require){
 		var id = require("widgetRegistry").register(this,"<AddYourWidgetName>")
 		var socket = require("socket")
 		this.view = $('<div class="<NameYourWidgetContainer>">')
-			this.handleMessage = function(message){
-			}
+		this.handleMessage = function(message){
+		}
 	}
 })
 ```
