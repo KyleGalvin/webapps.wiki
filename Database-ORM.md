@@ -1,0 +1,1 @@
+Bookshelf.js is used for object relational mapping between the javascript client and the backend database. Most of the logic for this is located in the [Data Layer](https://github.com/darkdigitaldream/webapps/blob/master/dbConnector.js) where the API for manipulating the database is exposed.
