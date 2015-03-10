@@ -1,0 +1,1 @@
+Moustache.js can be used for templating. This is especially useful when a widget receives large amounts of data to be rendered to the DOM. [Here](https://github.com/darkdigitaldream/webapps/blob/master/public/playlist.js) is an example of a widget that queries the server for a list of items, then uses moustache.js to format the JSON response.
