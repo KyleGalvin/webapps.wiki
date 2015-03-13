@@ -1,3 +1,5 @@
 When a client connects to the server from a web browser, the server will respond with a copy of the client application. When the application is invoked, the http connection is upgraded to a persistent websocket connection as the client framework initializes.
 
 When a client sends a [message](https://github.com/darkdigitaldream/webapps/wiki/Client-Server-Messaging) to the server, the message is received on the [server side socket](https://github.com/darkdigitaldream/webapps/blob/master/server.js). The message header (containing information about the sender and recipient) is stripped off by the socket manager and passed on to the [dispatcher](https://github.com/darkdigitaldream/webapps/blob/master/dispatcher.js) the message must contain a 'command' field. The dispatcher contains a hash table of valid command functions, and the requested function is selected from the hash table and executed with the arguments also supplied in the client message.
+
+![server side class diagram](https://raw.githubusercontent.com/darkdigitaldream/webapps/master/docs/serverClassDiagram.png)
