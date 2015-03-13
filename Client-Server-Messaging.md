@@ -14,7 +14,7 @@ request.args = ["tracks"]
 socket.write(request)
 ```
 
-The packet header structure is tightly coupled with the networking code located in the [client socket connection](https://github.com/darkdigitaldream/webapps/blob/master/public/socket.js) and the [server socket connection](https://github.com/darkdigitaldream/webapps/blob/master/server.js).
+The packet header structure is tightly coupled with the networking code located in the [client socket connection](https://github.com/darkdigitaldream/webapps/blob/master/public/socket.js) and the [server socket connection](https://github.com/darkdigitaldream/webapps/blob/master/websocket.js).
 
 The packet structure is implicitly defined. A complete list of it's structure is described below:
 
