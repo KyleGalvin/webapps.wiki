@@ -24,9 +24,8 @@ myPacket={
 		command:"myServerSideMethod",
 		args:["myServerSideMethodArg1","myServerSideMethodArg2"],
 		header:{
-			id:0,//myCallingWidgetUniqueID
-			widgetID:0,//not sure what the difference between this and the above ID are...
-			session:"local",//if local, route to local widget rather than server
+			id:0,//the socket id of the intended recipients computer (by socket identifier), or 'local' if routing between local widgets
+			widgetID:0,//the id of the intended recipient widget
 			widgetName:"myCallingWidgetName",//widgetNames are not unique, rather they loosely correspond to a widget type
 		}
 	}
