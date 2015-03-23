@@ -9,7 +9,7 @@ this.handleMessage = function(message){
 
 var request = {}
 request.command = "get"
-request.header = {id:id}
+request.header = {widgetID:id}
 request.args = ["tracks"]
 socket.write(request)
 ```
