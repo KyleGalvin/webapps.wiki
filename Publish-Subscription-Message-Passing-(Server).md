@@ -1,0 +1,1 @@
+The server has an integrated publish / subscribe mechanism built in, where entities can sign up to be notified of changes to the data model, as well as to receive notifications from any server-side dispatcher plugins
