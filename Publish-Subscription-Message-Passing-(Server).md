@@ -1,4 +1,4 @@
-The server has an integrated publish / subscribe mechanism built in, where entities can sign up to be notified of changes to the data model, as well as to receive notifications from any server-side dispatcher plugins.
+The server has an integrated [publish / subscribe](https://github.com/darkdigitaldream/webapps/blob/master/publishSubscribe.js) mechanism built in, where entities can sign up to be notified of changes to the data model, as well as to receive notifications from any server-side dispatcher plugins.
 
 This tool is built on top of a client/server [websocket connection](https://github.com/darkdigitaldream/webapps/wiki/Client-Server-Websocket-Transport), and allows client-side widgets to sign up to arbitrary events launched by other widgets, server modules, or data model changes.
 
