@@ -8,7 +8,7 @@ The subscription method has a hierarchical channel structure organized as an arr
 
 As a matter of convention, there are several channels associated with specific data within the system.
 
-```
+```javascript
 [] // the root channel; subscribing to this will allow you to receive all messages
 ['users','userA'] // the channel containing data specific to the user 'userA'
 ['model','Tracks'] // the channel containing any changes to the 'Tracks' table in the DB schema
