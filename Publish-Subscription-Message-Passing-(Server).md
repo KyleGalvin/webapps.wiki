@@ -12,5 +12,5 @@ As a matter of convention, there are several channels associated with specific d
 [] // the root channel; subscribing to this will allow you to receive all messages
 ['users','userA'] // the channel containing data specific to the user 'userA'
 ['model','Tracks'] // the channel containing any changes to the 'Tracks' table in the DB schema
-['log'] // this channel contains all server side console.log() data
+['log'] // this channel contains all server side console.log() data for debugging
 ```
