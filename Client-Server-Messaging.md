@@ -32,4 +32,4 @@ myPacket={
 }
 ```
 
-It is important to realize that the handleMessages() function are not only triggered as a response to a widget request, but can also be triggered by a server-side update, or another widget making requests. In this sense, the handleMessages() function serves as the widget's public API
+It is important to realize that the handleMessages() function are not only triggered as a response to a widget request, but can also be triggered by a server-side update, or another widget making requests. For this reason, the handleMessages() function serves as the widget's public API in the sense that it is the landing point for all external requests. Because of this, it is important to treat incoming information as if it were from an untrusted source until otherwise verified.
