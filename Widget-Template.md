@@ -29,3 +29,5 @@ define(function(require){
 	}
 })
 ```
+
+Widgets can communicate with each other as well as the server using the [Client Server Messaging Protocol](https://github.com/darkdigitaldream/webapps/wiki/Client-Server-Messaging). This protocol can be used to make requests to the [Server Side API](https://github.com/darkdigitaldream/webapps/wiki/Server-Side-API) or to call another widgets handleMessage() function, which serves as the widgets public API
