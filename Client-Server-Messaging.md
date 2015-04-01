@@ -1,6 +1,6 @@
 After instantiating a widget using the [widget template](https://github.com/darkdigitaldream/webapps/wiki/Widget-Template) , the widget holds a reference to the [socket singleton](https://github.com/darkdigitaldream/webapps/blob/master/websocket.js) responsible for communication between the client and server. It is easy to build a json packet and use the server.write() method to make a server request.
 
-The server response will use the data in your packet's request.header field to route the response back to the widgets handlemessage() function. Here is a minimal example that calls the server side function "get" with the parameter "tracks". The server receives the json request, and translates it to it's own internal "get('tracks')" call:
+The server response will use the widgetID in your packet's request.header field to route the response back to the widgets handlemessage() function. (the client session ID is inferred from the client socket object on the way to the server, and as such the widget does not need to specify this manually) Here is a minimal example that calls the server side function "get" with the parameter "tracks". The server receives the json request, and translates it to it's own internal "get('tracks')" call:
 
 ```javascript
 this.handleMessage = function(message){
