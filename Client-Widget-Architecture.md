@@ -1,1 +1,1 @@
-(client class diagram)[https://github.com/darkdigitaldream/webapps/blob/master/docs/ClientClassDiagram.png]
+![client class diagram](https://github.com/darkdigitaldream/webapps/blob/master/docs/ClientClassDiagram.png)
